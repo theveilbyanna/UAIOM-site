@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ultimate AI Office Master | AI phone answering for HVAC and plumbing contractors</title>
-<meta name="description" content="An AI assistant that answers your business phone 24/7, answers customer questions, and books appointments into your calendar. Built for HVAC and plumbing contractors in Riverside County. $95 onboarding, then $497 a month, with a founding deal for our first few customers: $97 the first month, then $297 a month.">
+<title>Ultimate AI Office Master | AI phone answering for any service business</title>
+<meta name="description" content="An AI assistant that answers your business phone 24/7, answers customer questions, and books appointments into your calendar. Built for any service-based business: HVAC, plumbing, roofing, cleaning, salons, auto repair, pet care and more. Basic $297 a month, Pro $497 a month, plus a $95 onboarding. Founding deal for the first 5 clients: $97 the first month.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://www.ultimateaiofficemaster.com/">
 <meta property="og:title" content="Ultimate AI Office Master">
-<meta property="og:description" content="AI phone answering for HVAC and plumbing contractors. Every call answered, day or night.">
+<meta property="og:description" content="AI phone answering for any service-based business. Every call answered, day or night.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.ultimateaiofficemaster.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -76,6 +76,12 @@ section{padding:52px 0}
 .plan ul{margin:18px 0 22px;padding:0;list-style:none}
 .plan li{padding:8px 0;border-top:1px solid var(--line)}
 .plan .btn{display:block}
+.plans{display:grid;gap:16px;margin-top:20px;max-width:480px}
+.plans .plan{margin-top:0}
+.plan.founding{border:2px solid var(--blue)}
+.plan h3{font-size:1.15rem}
+.who{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
+.who p{margin-top:2px}
 .fine{font-size:.9rem;margin-top:12px}
 
 .faq details{border-top:1px solid var(--line);padding:15px 0}
@@ -102,6 +108,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
   .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:56px}
   section{padding:72px 0}
   .list{grid-template-columns:1fr 1fr;gap:24px 56px}
+  .who{grid-template-columns:1fr 1fr 1fr;gap:20px 40px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
   .plan{margin-top:0}
   .me{grid-template-columns:220px 1fr;gap:48px;align-items:center}
@@ -125,12 +132,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
   <div class="wrap hero-grid">
     <div>
       <h1>Your business phone, answered 24/7.</h1>
-      <p class="lede">An AI assistant that answers your calls and texts, answers customer questions, and books appointments. For HVAC and plumbing contractors in Riverside County.</p>
+      <p class="lede">An AI assistant that answers your calls and texts, answers customer questions, and books appointments. For any service-based business, from HVAC, plumbing and roofing to cleaning, salons, auto repair and pet care.</p>
       <div class="btn-row">
         <a class="btn btn-main" href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a>
         <a class="btn btn-plain" href="#demo">Hear a sample call</a>
       </div>
-      <p class="fine">Get set up for a $95 onboarding. Founding deal for our first few customers: $97 the first month, then $297 a month. Monthly billing starts only after your assistant is live.</p>
+      <p class="fine">Basic $297 a month, Pro $497 a month, plus a $95 onboarding. Founding deal for my first 5 clients: $97 your first month. Monthly billing starts only after your assistant is live.</p>
     </div>
 
     <div class="log" aria-label="Example of the calls an assistant can handle overnight">
@@ -147,7 +154,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 <section id="demo" style="padding-top:0">
   <div class="wrap">
     <h2>Hear it take a call</h2>
-    <p class="sub">A sample call to an HVAC and plumbing business, start to finish.</p>
+    <p class="sub">A sample call to an HVAC and plumbing business, start to finish. For your business, it answers with your business name, your services, and your hours.</p>
     <audio controls preload="none" src="demo.mp3" style="width:100%;max-width:520px;margin-top:20px;display:block"></audio>
   </div>
 </section>
@@ -164,6 +171,21 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
   </div>
 </section>
 
+<section id="who">
+  <div class="wrap">
+    <h2>Built for any service business</h2>
+    <p class="sub">If your customers call to ask questions or book a time, it can answer for you. I set it up with your own services, hours, prices, and service area.</p>
+    <ul class="who">
+      <li><h3>Home services</h3><p>HVAC, plumbing, roofing, electrical, landscaping, pest control, handyman.</p></li>
+      <li><h3>Cleaning and repair</h3><p>House and carpet cleaning, appliance repair, pool service, moving.</p></li>
+      <li><h3>Beauty and wellness</h3><p>Salons, barbers, nail and lash studios, spas, massage.</p></li>
+      <li><h3>Auto</h3><p>Repair shops, mobile mechanics, detailing, towing.</p></li>
+      <li><h3>Pets</h3><p>Groomers, pet sitters, dog trainers, boarding.</p></li>
+      <li><h3>And more</h3><p>Tutors, photographers, contractors, and any business that books appointments.</p></li>
+    </ul>
+  </div>
+</section>
+
 <section id="how">
   <div class="wrap two">
     <div>
@@ -175,20 +197,39 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
       </ol>
     </div>
     <div id="pricing">
-      <div class="plan">
-        <h2>Pricing</h2>
-        <p class="amount" style="margin-top:14px">$497 <small>per month</small></p>
-        <p class="fine" style="margin-top:4px"><strong>+ $95 one-time onboarding</strong> to set up your assistant.</p>
-        <p class="fine" style="margin-top:8px"><strong>Founding deal for our first few customers:</strong> $97 your first month, then $297 a month.</p>
-        <ul>
-          <li>24/7 call and text answering</li>
-          <li>Appointment booking for up to three service types</li>
-          <li>Custom greeting with your business name</li>
-          <li>Setup done for you</li>
-        </ul>
-        <a class="btn btn-main" href="mailto:annahulett@ultimateaiofficemaster.com?subject=Get%20started">Get started</a>
-        <p class="fine">$95 onboarding to get started. Monthly billing starts only after your assistant is live and you've tested it. No long-term contract.</p>
+      <h2>Pricing</h2>
+      <p class="fine" style="margin-top:8px"><strong>Plus a $95 one-time onboarding</strong> to set up your assistant. Month to month, no long-term contract.</p>
+      <div class="plans">
+        <div class="plan founding">
+          <h3>Founding deal: my first 5 clients</h3>
+          <p class="amount" style="margin-top:12px">$97 <small>your first month</small></p>
+          <p class="fine" style="margin-top:8px">Then Basic at $297 a month. Only 5 spots.</p>
+          <a class="btn btn-main" style="margin-top:18px" href="https://buy.stripe.com/14A28tb374lEfs104I63K09?prefilled_promo_code=FOUNDING5" target="_blank" rel="noopener">Claim a founding spot</a>
+        </div>
+        <div class="plan">
+          <h3>Basic</h3>
+          <p class="amount" style="margin-top:12px">$297 <small>per month</small></p>
+          <ul>
+            <li>24/7 call and text answering</li>
+            <li>Answers questions about your services, hours, and area</li>
+            <li>Appointment booking for up to three service types</li>
+            <li>Custom greeting with your business name</li>
+            <li>Setup done for you</li>
+          </ul>
+          <a class="btn btn-main" href="https://buy.stripe.com/dRm8wRgnr5pIcfP7xa63K00" target="_blank" rel="noopener">Start Basic</a>
+        </div>
+        <div class="plan">
+          <h3>Pro</h3>
+          <p class="amount" style="margin-top:12px">$497 <small>per month</small></p>
+          <ul>
+            <li>Everything in Basic</li>
+            <li>Priority support</li>
+            <li>Advanced call routing, so no lead slips through</li>
+          </ul>
+          <a class="btn btn-main" href="https://buy.stripe.com/aFa4gBb376tMenXaJm63K01" target="_blank" rel="noopener">Start Pro</a>
+        </div>
       </div>
+      <p class="fine" style="max-width:480px">Not sure which one? <a href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a> or <a href="mailto:annahulett@ultimateaiofficemaster.com?subject=Which%20plan">email me</a>. I set up your assistant and you test it first. Start your plan once you've approved it: monthly billing starts only then.</p>
     </div>
   </div>
 </section>
@@ -197,10 +238,12 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
   <div class="wrap">
     <h2>Common questions</h2>
     <div class="faq-list">
+      <details><summary>Does it work for my kind of business?</summary><p>Yes. It works for any service-based business where customers call to ask questions or book a time. I set it up with your own services, hours, prices, and service area.</p></details>
       <details><summary>Is it a real person answering?</summary><p>No. It's an AI assistant with a natural-sounding voice. It answers as your business and doesn't claim to be human.</p></details>
       <details><summary>What if a caller asks something it doesn't know?</summary><p>It takes their name, number, and what they need, then sends you the message.</p></details>
       <details><summary>Do I have to change my phone number?</summary><p>No. You keep your number.</p></details>
-      <details><summary>When do I pay?</summary><p>There's a one-time $95 onboarding when we get started, so I can set up your assistant. The monthly fee starts only after it's set up, you've tested it, and you've approved it. Then it's $497 a month. Our first few customers get the founding deal: $97 the first month, then $297 a month.</p></details>
+      <details><summary>When do I pay?</summary><p>There's a one-time $95 onboarding when we get started, so I can set up your assistant. The monthly plan starts only after it's set up, you've tested it, and you've approved it. Basic is $297 a month and Pro is $497 a month. My first 5 clients get the founding deal: $97 the first month, then $297 a month for Basic.</p></details>
+      <details><summary>What's the difference between Basic and Pro?</summary><p>Basic answers your calls and texts 24/7, answers questions, books appointments, and takes messages. Pro adds priority support and advanced call routing.</p></details>
       <details><summary>Is there a contract?</summary><p>No. It's month to month.</p></details>
     </div>
   </div>
