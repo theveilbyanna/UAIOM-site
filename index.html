@@ -3,17 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ultimate AI Office Master | AI phone answering for any service business</title>
-<meta name="description" content="An AI assistant that answers your business phone 24/7, answers customer questions, and books appointments into your calendar. Built for any service-based business: HVAC, plumbing, roofing, cleaning, salons, auto repair, pet care and more. Basic $297 a month, Pro $497 a month, plus a $95 onboarding. Founding deal for the first 5 clients: $97 the first month.">
+<title>AI Receptionist + Quote Chaser for Any Business | Ultimate AI Office Master</title>
+<meta name="description" content="An AI receptionist that answers your calls and texts 24/7, books appointments, and chases your old estimates until they turn into jobs. Works for any business. Basic $297, Pro $497 or Elite $897 a month.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://www.ultimateaiofficemaster.com/">
-<meta property="og:title" content="Ultimate AI Office Master">
-<meta property="og:description" content="AI phone answering for any service-based business. Every call answered, day or night.">
+<meta property="og:site_name" content="Ultimate AI Office Master">
+<meta property="og:title" content="AI receptionist + Quote Chaser for any business">
+<meta property="og:description" content="Every call answered, day or night. Every old estimate followed up until it books. Set up for your business by Anna.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.ultimateaiofficemaster.com/">
+<meta property="og:image" content="https://www.ultimateaiofficemaster.com/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Ultimate AI Office Master",
+  "url": "https://www.ultimateaiofficemaster.com/",
+  "image": "https://www.ultimateaiofficemaster.com/anna.jpg",
+  "email": "annahulett@ultimateaiofficemaster.com",
+  "description": "AI receptionist and Quote Chaser for any business: answers calls and texts 24/7, books appointments, and follows up on unsold estimates.",
+  "founder": {"@type": "Person", "name": "Anna Hulett"},
+  "address": {"@type": "PostalAddress", "addressRegion": "CA", "addressCountry": "US"},
+  "areaServed": "US",
+  "makesOffer": [
+    {"@type": "Offer", "name": "Basic", "price": "297", "priceCurrency": "USD", "url": "https://www.ultimateaiofficemaster.com/#pricing"},
+    {"@type": "Offer", "name": "Pro with Quote Chaser", "price": "497", "priceCurrency": "USD", "url": "https://www.ultimateaiofficemaster.com/#pricing"},
+    {"@type": "Offer", "name": "Elite", "price": "897", "priceCurrency": "USD", "url": "https://www.ultimateaiofficemaster.com/#pricing"}
+  ]
+}
+</script>
 <style>
 :root{
   --ink:#16202E;
@@ -37,8 +61,9 @@ p{margin:0}
 
 .top{border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
-.brand{color:var(--ink);text-decoration:none;font-weight:700;line-height:1.2}
-.top-call{flex:none;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+.brand{color:var(--ink);text-decoration:none;font-weight:700;line-height:1.2;max-width:8.5em}
+.top nav{display:flex;gap:16px;align-items:center}
+.top nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
 
 .btn{display:inline-block;text-decoration:none;font-weight:600;font-size:1.02rem;padding:14px 22px;border-radius:8px;text-align:center;border:1.5px solid var(--blue)}
 .btn-main{background:var(--blue);color:var(--white)}
@@ -70,16 +95,24 @@ section{padding:52px 0}
 .steps li::before{content:counter(s) ".";font-weight:700;color:var(--blue);font-size:1.05rem}
 .steps p{margin-top:2px}
 
-.plan{border:1px solid var(--line);border-radius:12px;padding:24px 22px;margin-top:24px;max-width:480px;background:var(--white)}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);background:#E3ECF5;border-radius:999px;padding:3px 10px;margin-bottom:12px}
+.qc{display:grid;gap:28px}
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--blue);display:grid;gap:16px}
+.timeline li{position:relative;padding-left:18px}
+.timeline li::before{content:"";position:absolute;left:-7px;top:.45em;width:12px;height:12px;border-radius:50%;background:var(--white);border:2px solid var(--blue)}
+.timeline b{color:var(--ink);display:block}
+
+.plan{border:1px solid var(--line);border-radius:12px;padding:24px 22px;background:var(--white);display:flex;flex-direction:column}
 .amount{font-size:2.8rem;font-weight:700;color:var(--ink);line-height:1}
 .amount small{font-size:1.05rem;font-weight:500;color:var(--text)}
-.plan ul{margin:18px 0 22px;padding:0;list-style:none}
+.plan ul{margin:18px 0 22px;padding:0;list-style:none;flex:1}
 .plan li{padding:8px 0;border-top:1px solid var(--line)}
 .plan .btn{display:block}
-.plans{display:grid;gap:16px;margin-top:20px;max-width:480px}
-.plans .plan{margin-top:0}
-.plan.founding{border:2px solid var(--blue)}
+.plans{display:grid;gap:16px;margin-top:24px}
+.plan.pop{border:2px solid var(--blue)}
 .plan h3{font-size:1.15rem}
+.founding{border:2px solid var(--blue);border-radius:12px;padding:20px 22px;margin-top:24px;background:var(--white);display:grid;gap:14px}
+.founding .amount{font-size:2.2rem}
 .who{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
 .who p{margin-top:2px}
 .fine{font-size:.9rem;margin-top:12px}
@@ -104,13 +137,16 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 
 @media (min-width:820px){
   body{font-size:18px}
+  .brand{max-width:none}
   .hero{padding:72px 0 76px}
   .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:56px}
   section{padding:72px 0}
   .list{grid-template-columns:1fr 1fr;gap:24px 56px}
   .who{grid-template-columns:1fr 1fr 1fr;gap:20px 40px}
   .two{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-  .plan{margin-top:0}
+  .qc{grid-template-columns:1.1fr .9fr;gap:56px;align-items:start}
+  .plans{grid-template-columns:repeat(3,1fr)}
+  .founding{grid-template-columns:1fr auto;align-items:center}
   .me{grid-template-columns:220px 1fr;gap:48px;align-items:center}
   .me img{width:220px}
   .me .btn-row .btn,.me .btn-row .btn-main{flex:0 0 auto;min-width:130px}
@@ -122,7 +158,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/">Ultimate AI Office Master</a>
-    <a class="top-call" href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a call</a>
+    <nav aria-label="Main">
+      <a href="/quote-chaser/">Quote Chaser</a>
+      <a href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a call</a>
+    </nav>
   </div>
 </header>
 
@@ -131,21 +170,21 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 <div class="hero">
   <div class="wrap hero-grid">
     <div>
-      <h1>Your business phone, answered 24/7.</h1>
-      <p class="lede">An AI assistant that answers your calls and texts, answers customer questions, and books appointments. For any service-based business, from HVAC, plumbing and roofing to cleaning, salons, auto repair and pet care.</p>
+      <h1>Every call answered. Every quote followed up.</h1>
+      <p class="lede">An AI assistant that answers your calls and texts 24/7, answers customer questions, books appointments, and chases your old estimates until they turn into jobs. It works for any business. I set it up for yours.</p>
       <div class="btn-row">
         <a class="btn btn-main" href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a>
         <a class="btn btn-plain" href="#demo">Hear a sample call</a>
       </div>
-      <p class="fine">Basic $297 a month, Pro $497 a month, plus a $95 onboarding. Founding deal for my first 5 clients: $97 your first month. Monthly billing starts only after your assistant is live.</p>
+      <p class="fine">Basic $297, Pro $497 or Elite $897 a month. <!--F5--><strong>Founding deal, first 5 clients only: $97 to start.</strong> <!--/F5-->Monthly billing starts only after your assistant is live and you've approved it.</p>
     </div>
 
-    <div class="log" aria-label="Example of the calls an assistant can handle overnight">
+    <div class="log" aria-label="Example of what the assistant handles in a day">
       <div class="log-head"><strong>While you were out</strong><span>Example</span></div>
       <ol>
         <li><time>6:42 PM</time><span class="what">AC blowing warm air</span><span class="done">Booked for tomorrow, 9:00 AM</span></li>
         <li><time>9:15 PM</time><span class="what">Asked if you service Menifee</span><span class="done">Answered from your service area</span></li>
-        <li><time>2:14 AM</time><span class="what">Water heater leaking</span><span class="done">Booked first slot, 7:30 AM</span></li>
+        <li><time>10:05 AM</time><span class="what">Old estimate from October</span><span class="done">Quote Chaser texted, customer said yes. Booked Friday</span></li>
       </ol>
     </div>
   </div>
@@ -163,100 +202,150 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
   <div class="wrap">
     <h2>What it does</h2>
     <ul class="list">
-      <li><h3>Answers every call and text</h3><p>Nights, weekends, and while you're on a job.</p></li>
-      <li><h3>Answers customer questions</h3><p>Using your own services, hours, and service area.</p></li>
+      <li><h3>Answers every call and text</h3><p>Nights, weekends, and while you're busy with a customer.</p></li>
+      <li><h3>Answers customer questions</h3><p>Using your own services, hours, prices, and service area.</p></li>
       <li><h3>Books appointments</h3><p>Jobs go straight into your calendar.</p></li>
-      <li><h3>Takes a message when needed</h3><p>You get the caller's name, number, and what they need.</p></li>
+      <li><h3>Chases your old quotes</h3><p>Quote Chaser follows up every unsold estimate until it books or says no.</p></li>
     </ul>
   </div>
 </section>
 
-<section id="who">
+<section id="quote-chaser">
+  <div class="wrap qc">
+    <div>
+      <span class="tag">New: Quote Chaser</span>
+      <h2>Your old estimates are money you already earned.</h2>
+      <p class="sub">Most businesses send a quote and never follow up. The customer gets busy, forgets, or goes with whoever called back. Quote Chaser texts and calls every customer you quoted, answers their questions, and books the job.</p>
+      <p class="sub">In 2025, one Colorado HVAC company reported $1.8 million in revenue in under six months from a single text sent 10 days after an unsold estimate (<a href="https://www.servicetitan.com/blog/success-story-cooper-heating-sms-campaign-in-marketing-pro" target="_blank" rel="noopener">source</a>). Quote Chaser gives smaller shops that same follow-up.</p>
+      <div class="btn-row">
+        <a class="btn btn-main" href="/quote-chaser/">See how Quote Chaser works</a>
+      </div>
+      <p class="fine">Included in Pro and Elite.</p>
+    </div>
+    <ol class="timeline" aria-label="Quote Chaser follow-up schedule">
+      <li><b>Day 1: friendly text</b>Checks in on the estimate and offers to answer questions.</li>
+      <li><b>Day 3: AI phone call</b>Answers questions and books the job if they're ready.</li>
+      <li><b>Day 10: reminder text</b>The day most quotes go cold.</li>
+      <li><b>Day 21: last check-in</b>Closes the loop, or finds out why they said no.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="who">
   <div class="wrap">
-    <h2>Built for any service business</h2>
-    <p class="sub">If your customers call to ask questions or book a time, it can answer for you. I set it up with your own services, hours, prices, and service area.</p>
+    <h2>Works for any business I set it up for</h2>
+    <p class="sub">If your customers call, text, ask questions, book a time, or ask for a quote, I can set it up for you. I build it around your own services, hours, prices, and service area.</p>
     <ul class="who">
-      <li><h3>Home services</h3><p>HVAC, plumbing, roofing, electrical, landscaping, pest control, handyman.</p></li>
+      <li><h3>Home services</h3><p>HVAC, plumbing, roofing, electrical, solar, landscaping, pest control, handyman.</p></li>
       <li><h3>Cleaning and repair</h3><p>House and carpet cleaning, appliance repair, pool service, moving.</p></li>
       <li><h3>Beauty and wellness</h3><p>Salons, barbers, nail and lash studios, spas, massage.</p></li>
       <li><h3>Auto</h3><p>Repair shops, mobile mechanics, detailing, towing.</p></li>
-      <li><h3>Pets</h3><p>Groomers, pet sitters, dog trainers, boarding.</p></li>
-      <li><h3>And more</h3><p>Tutors, photographers, contractors, and any business that books appointments.</p></li>
+      <li><h3>Pets and animals</h3><p>Groomers, pet sitters, dog trainers, boarding, barns and stables.</p></li>
+      <li><h3>Any other business</h3><p>Shops, studios, tutors, photographers, contractors, offices. Tell me how you work and I'll set it up for yours.</p></li>
     </ul>
   </div>
 </section>
 
 <section id="how">
-  <div class="wrap two">
-    <div>
-      <h2>How it works</h2>
-      <ol class="steps">
-        <li><div><h3>Tell me about your business</h3><p>Services, hours, and service area.</p></div></li>
-        <li><div><h3>I set up your assistant</h3><p>Nothing for you to install or learn.</p></div></li>
-        <li><div><h3>You test it, then it goes live</h3><p>Call it yourself and tell me what to change. Monthly billing starts only after you approve it.</p></div></li>
-      </ol>
-    </div>
-    <div id="pricing">
-      <h2>Pricing</h2>
-      <p class="fine" style="margin-top:8px"><strong>Plus a $95 one-time onboarding</strong> to set up your assistant. Month to month, no long-term contract.</p>
-      <div class="plans">
-        <div class="plan founding">
-          <h3>Founding deal: my first 5 clients</h3>
-          <p class="amount" style="margin-top:12px">$97 <small>your first month</small></p>
-          <p class="fine" style="margin-top:8px">Then Basic at $297 a month. Only 5 spots.</p>
-          <a class="btn btn-main" style="margin-top:18px" href="https://buy.stripe.com/14A28tb374lEfs104I63K09?prefilled_promo_code=FOUNDING5" target="_blank" rel="noopener">Claim a founding spot</a>
-        </div>
-        <div class="plan">
-          <h3>Basic</h3>
-          <p class="amount" style="margin-top:12px">$297 <small>per month</small></p>
-          <ul>
-            <li>24/7 call and text answering</li>
-            <li>Answers questions about your services, hours, and area</li>
-            <li>Appointment booking for up to three service types</li>
-            <li>Custom greeting with your business name</li>
-            <li>Setup done for you</li>
-          </ul>
-          <a class="btn btn-main" href="https://buy.stripe.com/dRm8wRgnr5pIcfP7xa63K00" target="_blank" rel="noopener">Start Basic</a>
-        </div>
-        <div class="plan">
-          <h3>Pro</h3>
-          <p class="amount" style="margin-top:12px">$497 <small>per month</small></p>
-          <ul>
-            <li>Everything in Basic</li>
-            <li>Priority support</li>
-            <li>Advanced call routing, so no lead slips through</li>
-          </ul>
-          <a class="btn btn-main" href="https://buy.stripe.com/aFa4gBb376tMenXaJm63K01" target="_blank" rel="noopener">Start Pro</a>
-        </div>
-      </div>
-      <p class="fine" style="max-width:480px">Not sure which one? <a href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a> or <a href="mailto:annahulett@ultimateaiofficemaster.com?subject=Which%20plan">email me</a>. I set up your assistant and you test it first. Start your plan once you've approved it: monthly billing starts only then.</p>
-    </div>
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><div><h3>Tell me about your business</h3><p>Services, hours, service area, and your old estimates if you're on Pro or Elite.</p></div></li>
+      <li><div><h3>I set up your assistant</h3><p>Nothing for you to install or learn.</p></div></li>
+      <li><div><h3>You test it, then it goes live</h3><p>Call it yourself and tell me what to change. Monthly billing starts only after you approve it.</p></div></li>
+    </ol>
   </div>
 </section>
 
-<section class="band faq" id="faq">
+<section class="band" id="pricing">
+  <div class="wrap">
+    <h2>Pricing</h2>
+    <p class="sub">Month to month, no long-term contract. Your monthly plan starts only after your assistant is set up and you've approved it.</p>
+
+    <div class="plans">
+      <div class="plan">
+        <h3>Basic</h3>
+        <p class="fine" style="margin-top:4px">Never miss a call</p>
+        <p class="amount" style="margin-top:12px">$297 <small>per month</small></p>
+        <ul>
+          <li>24/7 call and text answering</li>
+          <li>Answers questions about your services, hours, prices, and area</li>
+          <li>Books appointments for up to three service types</li>
+          <li>Takes messages and sends you a summary of every call</li>
+          <li>Custom greeting with your business name</li>
+          <li>Setup done for you</li>
+        </ul>
+        <a class="btn btn-main" href="https://buy.stripe.com/dRm8wRgnr5pIcfP7xa63K00" target="_blank" rel="noopener">Start Basic</a>
+      </div>
+      <div class="plan pop">
+        <span class="tag" style="align-self:flex-start">Most popular</span>
+        <h3>Pro</h3>
+        <p class="fine" style="margin-top:4px">Win back the jobs you quoted</p>
+        <p class="amount" style="margin-top:12px">$497 <small>per month</small></p>
+        <ul>
+          <li>Everything in Basic</li>
+          <li><strong>Quote Chaser:</strong> every unsold estimate gets follow-up texts and an AI call until it books or says no</li>
+          <li>Starts with a sweep of your old estimates, up to 300</li>
+          <li>Unlimited appointment types</li>
+          <li>Monthly report: calls answered, jobs booked, money recovered</li>
+          <li>Priority support</li>
+        </ul>
+        <a class="btn btn-main" href="https://buy.stripe.com/aFa4gBb376tMenXaJm63K01" target="_blank" rel="noopener">Start Pro</a>
+      </div>
+      <div class="plan">
+        <h3>Elite</h3>
+        <p class="fine" style="margin-top:4px">Your whole front office</p>
+        <p class="amount" style="margin-top:12px">$897 <small>per month</small></p>
+        <ul>
+          <li>Everything in Pro</li>
+          <li><strong>Speed-to-Lead:</strong> new leads from your website, Facebook, Google, Thumbtack, or Angi get a call or text within 60 seconds</li>
+          <li>Live transfer of urgent calls to your phone</li>
+          <li>Google review requests after every job</li>
+          <li>English and Spanish</li>
+          <li>Same-day changes and a monthly tune-up call with me</li>
+        </ul>
+        <a class="btn btn-main" href="https://buy.stripe.com/cNi3cx0ot5pI93DdVy63K02" target="_blank" rel="noopener">Start Elite</a>
+      </div>
+    </div>
+
+    <!--F5-->
+    <div class="founding" id="founding">
+      <div>
+        <h3>Founding deal: first 5 clients only</h3>
+        <p class="amount" style="margin-top:10px">$97 <small>to start</small></p>
+        <p class="fine" style="margin-top:8px">Your first month is $97, then Basic at $297 a month. Only 5 spots. When all 5 are taken, this deal ends and the link closes automatically.</p>
+      </div>
+      <a class="btn btn-main" href="https://buy.stripe.com/14A28tb374lEfs104I63K09?prefilled_promo_code=FOUNDING5" target="_blank" rel="noopener">Claim a founding spot</a>
+    </div>
+    <!--/F5-->
+
+    <p class="fine" style="max-width:40em">Not sure which one? <a href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a> or <a href="mailto:annahulett@ultimateaiofficemaster.com?subject=Which%20plan">email me</a>. I set up your assistant and you test it first. Start your plan once you've approved it.</p>
+  </div>
+</section>
+
+<section class="faq" id="faq">
   <div class="wrap">
     <h2>Common questions</h2>
     <div class="faq-list">
-      <details><summary>Does it work for my kind of business?</summary><p>Yes. It works for any service-based business where customers call to ask questions or book a time. I set it up with your own services, hours, prices, and service area.</p></details>
+      <details><summary>Does it work for my kind of business?</summary><p>Yes. It works for any business I set it up for: if your customers call, text, ask questions, book a time, or ask for a quote, it can handle it. I build it with your own services, hours, prices, and service area.</p></details>
       <details><summary>Is it a real person answering?</summary><p>No. It's an AI assistant with a natural-sounding voice. It answers as your business and doesn't claim to be human.</p></details>
+      <details><summary>What is Quote Chaser?</summary><p>It follows up on estimates you gave that never turned into a job. It texts the customer, calls them with the AI assistant, answers their questions, and books the job when they're ready. It's included in Pro and Elite. <a href="/quote-chaser/">See how it works</a>.</p></details>
+      <details><summary>Will Quote Chaser bother my customers?</summary><p>No. It only contacts people who asked you for an estimate, sends four short, friendly messages over 21 days, texts only during the day, and stops right away when someone replies STOP or says they're not interested.</p></details>
       <details><summary>What if a caller asks something it doesn't know?</summary><p>It takes their name, number, and what they need, then sends you the message.</p></details>
       <details><summary>Do I have to change my phone number?</summary><p>No. You keep your number.</p></details>
-      <details><summary>When do I pay?</summary><p>There's a one-time $95 onboarding when we get started, so I can set up your assistant. The monthly plan starts only after it's set up, you've tested it, and you've approved it. Basic is $297 a month and Pro is $497 a month. My first 5 clients get the founding deal: $97 the first month, then $297 a month for Basic.</p></details>
-      <details><summary>What's the difference between Basic and Pro?</summary><p>Basic answers your calls and texts 24/7, answers questions, books appointments, and takes messages. Pro adds priority support and advanced call routing.</p></details>
+      <details><summary>When do I pay?</summary><p>Your monthly plan starts only after your assistant is set up, you've tested it, and you've approved it. Basic is $297 a month, Pro is $497 a month, and Elite is $897 a month. <!--F5-->My first 5 clients get the founding deal: $97 to start, then $297 a month for Basic. It ends when all 5 spots are taken.<!--/F5--></p></details>
+      <details><summary>What's the difference between Basic, Pro, and Elite?</summary><p>Basic answers your calls and texts 24/7, answers questions, books appointments, and takes messages. Pro adds Quote Chaser, unlimited appointment types, a monthly report, and priority support. Elite adds Speed-to-Lead for new leads, live call transfer, review requests, English and Spanish, and same-day changes.</p></details>
       <details><summary>Is there a contract?</summary><p>No. It's month to month.</p></details>
     </div>
   </div>
 </section>
 
-
-
-<section id="contact">
+<section class="band" id="contact">
   <div class="wrap me">
     <img src="anna.jpg" alt="Anna, founder of Ultimate AI Office Master" width="480" height="600" loading="lazy">
     <div>
       <h2>You work directly with me</h2>
-      <p class="sub">I'm Anna. Ultimate AI Office Master is a one-person business in Riverside County. I set up every assistant myself, and if something needs changing, you reach me, not a call center.</p>
+      <p class="sub">I'm Anna. Ultimate AI Office Master is a one-person business in Riverside County, California. I set up every assistant myself, and if something needs changing, you reach me, not a call center.</p>
       <div class="btn-row">
         <a class="btn btn-main" href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a>
         <a class="btn btn-plain" href="mailto:annahulett@ultimateaiofficemaster.com?subject=AI%20phone%20answering">Email me</a>
@@ -270,6 +359,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 <footer>
   <div class="wrap">
     <nav aria-label="Footer">
+      <a href="/quote-chaser/">Quote Chaser</a>
+      <a href="/roofing/">For roofers</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms of Service</a>
     </nav>

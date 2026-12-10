@@ -13,7 +13,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:#fff;color:#3D4A5C;font-family:"Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:17px;line-height:1.55}
 a{color:#1F4E79}
-a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid #1F4E79;outline-offset:2px}
+a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid #1F4E79;outline-offset:2px}
 .top{border-bottom:1px solid #DDE3EA;padding:16px 20px}
 .top a{color:#16202E;text-decoration:none;font-weight:700}
 main{max-width:680px;margin:0 auto;padding:32px 20px 56px}
@@ -26,9 +26,11 @@ legend+*{clear:both}
 .hint{font-size:.93rem;margin:0 0 14px}
 label{display:block;font-weight:600;color:#16202E;margin:16px 0 6px}
 label span{font-weight:400;color:#51627A}
-input,textarea{width:100%;font:inherit;color:#16202E;padding:12px 14px;border:1.5px solid #C9D2DC;border-radius:8px;background:#fff}
+input,textarea,select{width:100%;font:inherit;color:#16202E;padding:12px 14px;border:1.5px solid #C9D2DC;border-radius:8px;background:#fff}
+.check{display:flex;gap:10px;align-items:flex-start;font-weight:600;color:#16202E;margin:18px 0 6px}
+.check input{width:22px;height:22px;flex:none;margin-top:2px}
 textarea{min-height:96px;resize:vertical}
-input:focus,textarea:focus{border-color:#1F4E79}
+input:focus,textarea:focus,select:focus{border-color:#1F4E79}
 .req{color:#A12D2D}
 .actions{border-top:1px solid #DDE3EA;margin-top:32px;padding-top:24px}
 button{width:100%;font:inherit;font-weight:600;font-size:1.05rem;padding:15px 22px;border-radius:8px;border:1.5px solid #1F4E79;background:#1F4E79;color:#fff;cursor:pointer}
@@ -43,7 +45,7 @@ footer{border-top:1px solid #DDE3EA;padding:24px 20px;font-size:.95rem}
 <header class="top"><a href="/">&larr; Ultimate AI Office Master</a></header>
 <main>
 <h1>Business setup form</h1>
-<p class="intro">This tells me how your AI assistant should answer your phone. It takes about 10 minutes. Skip anything you're not sure about and we'll cover it on a call.</p>
+<p class="intro">This tells me how your AI assistant should answer your phone, and how Quote Chaser should follow up on your old estimates. It takes about 10 minutes. Skip anything you're not sure about and we'll cover it on a call.</p>
 <p class="intro"><span class="req">*</span> means required.</p>
 
 <form id="intake" novalidate>
@@ -62,6 +64,15 @@ footer{border-top:1px solid #DDE3EA;padding:24px 20px;font-size:.95rem}
 <input id="f_line" name="Business phone line" type="tel">
 <label for="f_web">Website <span>(if you have one)</span></label>
 <input id="f_web" name="Website" type="url" inputmode="url">
+<label for="f_plan">Which plan do you want?</label>
+<select id="f_plan" name="Plan">
+<option value="">Choose one</option>
+<option>Basic: $297 a month</option>
+<option>Pro with Quote Chaser: $497 a month</option>
+<option>Elite: $897 a month</option>
+<option>Founding deal: $97 to start (first 5 clients)</option>
+<option>Not sure yet</option>
+</select>
 </fieldset>
 
 <fieldset>
@@ -114,6 +125,23 @@ footer{border-top:1px solid #DDE3EA;padding:24px 20px;font-size:.95rem}
 </fieldset>
 
 <fieldset>
+<legend><h2>Quote Chaser <span style="font-weight:400;color:#51627A">(Pro and Elite)</span></h2></legend>
+<p class="hint">Quote Chaser follows up on estimates you gave that never turned into a job. Skip this part if you're on Basic.</p>
+<label for="f_qcount">About how many unsold estimates do you have from the last 12 months?</label>
+<input id="f_qcount" name="Unsold estimates" inputmode="numeric" placeholder="About 80">
+<label for="f_qwhere">Where do you keep them?</label>
+<input id="f_qwhere" name="Where estimates are kept" placeholder="Paper, spreadsheet, Jobber, Housecall Pro, ServiceTitan...">
+<label for="f_qsize">What's your average job size?</label>
+<input id="f_qsize" name="Average job size" placeholder="$1,200">
+<label for="f_qoffer">Anything it can offer customers who are on the fence? <span>(or leave blank)</span></label>
+<textarea id="f_qoffer" name="Offer for undecided customers" placeholder="Financing, $50 off if they book this month, a free second look..."></textarea>
+<label for="f_qback">Which phone number should customers call or text back?</label>
+<input id="f_qback" name="Callback number" type="tel">
+<label class="check" for="f_qok"><input id="f_qok" name="Customers asked for estimates" type="checkbox" value="Yes"> The customers on my list asked me for an estimate and gave me their phone number.</label>
+<p class="hint">After you send this form, reply to my email with your list of estimates: a spreadsheet, an export from your job software, or photos of your paper quotes.</p>
+</fieldset>
+
+<fieldset>
 <legend><h2>Messages</h2></legend>
 <label for="f_msgs">Where should messages and new bookings go?</label>
 <input id="f_msgs" name="Send messages to" placeholder="Text my cell, email me, or both">
@@ -143,7 +171,8 @@ document.getElementById('intake').addEventListener('submit',function(e){
   }
   err.hidden=true;
   var lines=[];
-  f.querySelectorAll('input,textarea').forEach(function(el){
+  f.querySelectorAll('input,textarea,select').forEach(function(el){
+    if(el.type==='checkbox'&&!el.checked) return;
     var v=el.value.trim(); if(v) lines.push(el.name.toUpperCase()+':\n'+v+'\n');
   });
   var biz=document.getElementById('f_business').value.trim();

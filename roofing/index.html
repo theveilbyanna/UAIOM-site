@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ultimate AI Office Master | AI phone answering for roofing contractors</title>
-<meta name="description" content="An AI assistant that answers your business phone 24/7, answers customer questions, and books inspections and estimates into your calendar. Built for roofing contractors. Basic $297 a month, Pro $497 a month, plus a $95 onboarding. Founding deal for the first 5 clients: $97 the first month.">
+<meta name="description" content="An AI assistant that answers your business phone 24/7, answers customer questions, and books inspections and estimates into your calendar. Quote Chaser follows up every unsold roof estimate until it books. Built for roofing contractors. Basic $297, Pro $497 or Elite $897 a month.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="canonical" href="https://www.ultimateaiofficemaster.com/roofing/">
 <meta property="og:title" content="Ultimate AI Office Master">
@@ -37,8 +37,9 @@ p{margin:0}
 
 .top{border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:14px}
-.brand{color:var(--ink);text-decoration:none;font-weight:700;line-height:1.2}
-.top-call{flex:none;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+.brand{color:var(--ink);text-decoration:none;font-weight:700;line-height:1.2;max-width:8.5em}
+.top nav{display:flex;gap:16px;align-items:center}
+.top nav a{flex:none;color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
 
 .btn{display:inline-block;text-decoration:none;font-weight:600;font-size:1.02rem;padding:14px 22px;border-radius:8px;text-align:center;border:1.5px solid var(--blue)}
 .btn-main{background:var(--blue);color:var(--white)}
@@ -83,6 +84,8 @@ section{padding:52px 0}
 .who{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:14px}
 .who p{margin-top:2px}
 .fine{font-size:.9rem;margin-top:12px}
+.two{display:grid;gap:48px}
+.tag{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);background:#E3ECF5;border-radius:999px;padding:3px 10px;margin-bottom:12px}
 
 .faq details{border-top:1px solid var(--line);padding:15px 0}
 .faq details:last-child{border-bottom:1px solid var(--line)}
@@ -104,6 +107,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 
 @media (min-width:820px){
   body{font-size:18px}
+  .brand{max-width:none}
   .hero{padding:72px 0 76px}
   .hero-grid{grid-template-columns:1.1fr .9fr;align-items:center;gap:56px}
   section{padding:72px 0}
@@ -122,7 +126,10 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 <header class="top">
   <div class="wrap">
     <a class="brand" href="/">Ultimate AI Office Master</a>
-    <a class="top-call" href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a call</a>
+    <nav aria-label="Main">
+      <a href="/quote-chaser/">Quote Chaser</a>
+      <a href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a call</a>
+    </nav>
   </div>
 </header>
 
@@ -137,7 +144,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
         <a class="btn btn-main" href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a>
         <a class="btn btn-plain" href="#demo">Hear a sample call</a>
       </div>
-      <p class="fine">Basic $297 a month, Pro $497 a month, plus a $95 onboarding. Founding deal for my first 5 clients: $97 your first month. Monthly billing starts only after your assistant is live.</p>
+      <p class="fine">Basic $297, Pro $497 or Elite $897 a month. <!--F5--><strong>Founding deal, first 5 clients only: $97 to start.</strong> <!--/F5-->Monthly billing starts only after your assistant is live and you've approved it.</p>
     </div>
 
     <div class="log" aria-label="Example of the calls an assistant can handle overnight">
@@ -171,7 +178,16 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
   </div>
 </section>
 
-<section id="how">
+<section id="quote-chaser">
+  <div class="wrap">
+    <span class="tag">New: Quote Chaser</span>
+    <h2>Storm-season estimates going cold?</h2>
+    <p class="sub">You inspect the roof, send the estimate, and never hear back. Quote Chaser texts and calls every homeowner you quoted, answers their questions, and books the job. It follows up on day 1, 3, 10 and 21, and stops the moment someone says no. Included in Pro and Elite.</p>
+    <div class="btn-row"><a class="btn btn-plain" href="/quote-chaser/">See how Quote Chaser works</a></div>
+  </div>
+</section>
+
+<section class="band" id="how">
   <div class="wrap two">
     <div>
       <h2>How it works</h2>
@@ -183,22 +199,24 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
     </div>
     <div id="pricing">
       <h2>Pricing</h2>
-      <p class="fine" style="margin-top:8px"><strong>Plus a $95 one-time onboarding</strong> to set up your assistant. Month to month, no long-term contract.</p>
+      <p class="fine" style="margin-top:8px">Month to month, no long-term contract. Your monthly plan starts only after your assistant is set up and you've approved it.</p>
       <div class="plans">
+        <!--F5-->
         <div class="plan founding">
-          <h3>Founding deal: my first 5 clients</h3>
-          <p class="amount" style="margin-top:12px">$97 <small>your first month</small></p>
-          <p class="fine" style="margin-top:8px">Then Basic at $297 a month. Only 5 spots.</p>
+          <h3>Founding deal: first 5 clients only</h3>
+          <p class="amount" style="margin-top:12px">$97 <small>to start</small></p>
+          <p class="fine" style="margin-top:8px">Your first month is $97, then Basic at $297 a month. Only 5 spots. When all 5 are taken, this deal ends and the link closes automatically.</p>
           <a class="btn btn-main" style="margin-top:18px" href="https://buy.stripe.com/14A28tb374lEfs104I63K09?prefilled_promo_code=FOUNDING5" target="_blank" rel="noopener">Claim a founding spot</a>
         </div>
+        <!--/F5-->
         <div class="plan">
           <h3>Basic</h3>
           <p class="amount" style="margin-top:12px">$297 <small>per month</small></p>
           <ul>
             <li>24/7 call and text answering</li>
-            <li>Answers questions about your services, hours, and area</li>
-            <li>Appointment booking for up to three service types</li>
-            <li>Custom greeting with your business name</li>
+            <li>Answers questions about your services, hours, prices, and area</li>
+            <li>Books inspections and estimates for up to three service types</li>
+            <li>Takes messages and sends you a summary of every call</li>
             <li>Setup done for you</li>
           </ul>
           <a class="btn btn-main" href="https://buy.stripe.com/dRm8wRgnr5pIcfP7xa63K00" target="_blank" rel="noopener">Start Basic</a>
@@ -208,26 +226,42 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
           <p class="amount" style="margin-top:12px">$497 <small>per month</small></p>
           <ul>
             <li>Everything in Basic</li>
+            <li><strong>Quote Chaser:</strong> every unsold roof estimate gets follow-up texts and an AI call until it books or says no</li>
+            <li>Starts with a sweep of your old estimates, up to 300</li>
+            <li>Monthly report: calls answered, jobs booked, money recovered</li>
             <li>Priority support</li>
-            <li>Advanced call routing, so no lead slips through</li>
           </ul>
           <a class="btn btn-main" href="https://buy.stripe.com/aFa4gBb376tMenXaJm63K01" target="_blank" rel="noopener">Start Pro</a>
         </div>
+        <div class="plan">
+          <h3>Elite</h3>
+          <p class="amount" style="margin-top:12px">$897 <small>per month</small></p>
+          <ul>
+            <li>Everything in Pro</li>
+            <li><strong>Speed-to-Lead:</strong> storm leads from your website, Facebook, Google, Thumbtack, or Angi get a call or text within 60 seconds</li>
+            <li>Live transfer of urgent leak calls to your phone</li>
+            <li>Google review requests after every job</li>
+            <li>English and Spanish</li>
+            <li>Same-day changes and a monthly tune-up call with me</li>
+          </ul>
+          <a class="btn btn-main" href="https://buy.stripe.com/cNi3cx0ot5pI93DdVy63K02" target="_blank" rel="noopener">Start Elite</a>
+        </div>
       </div>
-      <p class="fine" style="max-width:480px">Not sure which one? <a href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a> or <a href="mailto:annahulett@ultimateaiofficemaster.com?subject=Which%20plan%20(roofing)">email me</a>. I set up your assistant and you test it first. Start your plan once you've approved it: monthly billing starts only then.</p>
+      <p class="fine" style="max-width:480px">Not sure which one? <a href="https://cal.com/uaiom/uaiom-appts" target="_blank" rel="noopener">Book a free call</a> or <a href="mailto:annahulett@ultimateaiofficemaster.com?subject=Which%20plan%20(roofing)">email me</a>. I set up your assistant and you test it first. Start your plan once you've approved it.</p>
     </div>
   </div>
 </section>
 
-<section class="band faq" id="faq">
+<section class="faq" id="faq">
   <div class="wrap">
     <h2>Common questions</h2>
     <div class="faq-list">
       <details><summary>Is it a real person answering?</summary><p>No. It's an AI assistant with a natural-sounding voice. It answers as your business and doesn't claim to be human.</p></details>
       <details><summary>What if a caller asks something it doesn't know?</summary><p>It takes their name, number, and what they need, then sends you the message.</p></details>
       <details><summary>Do I have to change my phone number?</summary><p>No. You keep your number.</p></details>
-      <details><summary>When do I pay?</summary><p>There's a one-time $95 onboarding when we get started, so I can set up your assistant. The monthly plan starts only after it's set up, you've tested it, and you've approved it. Basic is $297 a month and Pro is $497 a month. My first 5 clients get the founding deal: $97 the first month, then $297 a month for Basic.</p></details>
-      <details><summary>What's the difference between Basic and Pro?</summary><p>Basic answers your calls and texts 24/7, answers questions, books appointments, and takes messages. Pro adds priority support and advanced call routing.</p></details>
+      <details><summary>When do I pay?</summary><p>Your monthly plan starts only after your assistant is set up, you've tested it, and you've approved it. Basic is $297 a month, Pro is $497 a month, and Elite is $897 a month. <!--F5-->My first 5 clients get the founding deal: $97 to start, then $297 a month for Basic. It ends when all 5 spots are taken.<!--/F5--></p></details>
+      <details><summary>What's the difference between Basic, Pro, and Elite?</summary><p>Basic answers your calls and texts 24/7, answers questions, books inspections, and takes messages. Pro adds Quote Chaser for your unsold roof estimates, a monthly report, and priority support. Elite adds Speed-to-Lead for storm leads, live call transfer, review requests, English and Spanish, and same-day changes.</p></details>
+      <details><summary>What is Quote Chaser?</summary><p>It follows up on roof estimates that never turned into a job. It texts the homeowner, calls them with the AI assistant, answers their questions, and books the job when they're ready. <a href="/quote-chaser/">See how it works</a>.</p></details>
       <details><summary>Will it talk about insurance claims?</summary><p>Only what you tell it to say, like whether you work with insurance companies. It doesn't give advice on a claim.</p></details>
       <details><summary>Is there a contract?</summary><p>No. It's month to month.</p></details>
     </div>
@@ -236,7 +270,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 
 
 
-<section id="contact">
+<section class="band" id="contact">
   <div class="wrap me">
     <img src="/anna.jpg" alt="Anna, founder of Ultimate AI Office Master" width="480" height="600" loading="lazy">
     <div>
@@ -255,6 +289,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 <footer>
   <div class="wrap">
     <nav aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="/quote-chaser/">Quote Chaser</a>
       <a href="/privacy.html">Privacy Policy</a>
       <a href="/terms.html">Terms of Service</a>
     </nav>

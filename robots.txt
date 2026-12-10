@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /hq.html
+Disallow: /intake.html
+Allow: /
+
+Sitemap: https://www.ultimateaiofficemaster.com/sitemap.xml
